@@ -3,9 +3,9 @@
 `registerKit(kit)`<br>
 と書く。
 
-# Kit.class 引数一覧
+# Kit.class 変数一覧
 
-|引数名|説明|型|
+|変数名|説明|型|
 |------|---|--|
 |name|キット選択メニューで表示される名前|String|
 |id|内部で処理するためのID<br>他の Kit と重複してはいけない|String|
